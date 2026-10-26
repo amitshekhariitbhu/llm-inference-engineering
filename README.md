@@ -418,6 +418,25 @@ Let's get started: [How do you serve a speech LLM with low latency?](https://out
 
 ---
 
+## How does speculative decoding speed up speech token generation?
+
+In this blog, we will learn about how speculative decoding speeds up speech token generation. We will also see why speech token generation is slow, how a draft model guesses and a main model verifies, why the normal checking rule struggles with speech tokens, how a tolerance rule fixes it, how draft heads can replace a separate draft model, and where it works well and where it fails.
+
+We will cover the following:
+
+* What are speech tokens?
+* Why is speech token generation slow?
+* What is speculative decoding?
+* How does speculative decoding work step by step?
+* Why does the normal checking rule struggle with speech tokens?
+* How does a tolerance rule fix it?
+* Draft heads instead of a separate draft model
+* Where it works well and where it fails
+
+Let's get started: [How does speculative decoding speed up speech token generation?](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens)
+
+---
+
 # Part 4: Engines and Formats
 
 These optimizations come together inside real serving engines and model formats. Let's see how the most important ones work.
