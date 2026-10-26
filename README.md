@@ -333,6 +333,27 @@ Let's get started: [N-gram Speculation in LLMs](https://outcomeschool.com/blog/n
 
 ---
 
+## Multi-Token Prediction (MTP)
+
+In this blog, we will learn about Multi-Token Prediction (MTP), a way of training an LLM to guess several upcoming tokens at each position instead of only the very next token. This gives the model a richer learning signal during training, and the extra guesses can also be used to generate text faster.
+
+We will cover the following:
+
+* How does a normal LLM learn?
+* The problem with predicting only the next token
+* What is Multi-Token Prediction?
+* How does MTP work during training?
+* Design 1: Parallel heads (Meta)
+* Design 2: Sequential modules (DeepSeek-V3)
+* How does MTP make generation faster?
+* MTP in code
+* Next-Token Prediction vs Multi-Token Prediction
+* Where MTP works well and where it fails
+
+Let's get started: [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
+
+---
+
 ## How does Token Streaming work?
 
 In this blog, we will learn about how Token Streaming works. We will also see why we need it, how the server and the browser talk to each other to make it happen, and where it is used in real systems like ChatGPT and Claude.
