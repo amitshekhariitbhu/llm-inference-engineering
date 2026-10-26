@@ -396,6 +396,28 @@ Let's get started: [How does Prompt Caching work?](https://outcomeschool.com/blo
 
 ---
 
+## How do you serve a speech LLM with low latency?
+
+In this blog, we will learn about how we serve a speech LLM with low latency. We will also see where the waiting time comes from in a voice conversation, how streaming the input and the output remove most of that waiting, how the server keeps the audio faster than real time, how it reuses the past conversation, how it handles a user who interrupts, and which trade-offs we must accept.
+
+We will cover the following:
+
+* What is a speech LLM?
+* What does low latency mean in a voice conversation?
+* Where does the waiting time come from?
+* Streaming the input while the user speaks
+* Detecting the end of the turn quickly
+* Getting the first audio out fast
+* Staying faster than real time
+* Reusing the conversation with the KV cache
+* Handling interruptions
+* Sending the audio over the network
+* The trade-offs we must accept
+
+Let's get started: [How do you serve a speech LLM with low latency?](https://outcomeschool.com/blog/speech-llm-serving)
+
+---
+
 # Part 4: Engines and Formats
 
 These optimizations come together inside real serving engines and model formats. Let's see how the most important ones work.
