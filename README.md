@@ -486,6 +486,25 @@ Let's get started: [How does vLLM work?](https://outcomeschool.com/blog/how-does
 
 ---
 
+## How to Deploy an LLM in Production?
+
+In this blog, we will learn about how to deploy an LLM in production. We will also see how running an LLM for real users differs from running it on our laptop, how to choose between an API and self-hosting, how to calculate the GPU memory we need, how an inference server serves many users at once, and how to scale, monitor, and safely update the deployment.
+
+We will cover the following:
+
+* Laptop vs production
+* Step 1: Choose how to get the model
+* Step 2: Calculate the GPU memory
+* Step 3: Run an inference server
+* Step 4: Put an API layer in front
+* Step 5: Scale with the traffic
+* Step 6: Monitor the deployment
+* Step 7: Roll out new versions safely
+
+Let's get started: [How to Deploy an LLM in Production?](https://outcomeschool.com/blog/llm-deployment-in-production)
+
+---
+
 ## How does SGLang work?
 
 In this blog, we will learn about how SGLang works. We will also see what problem it solves, how it makes serving large language models faster, and the clever ideas that make it special.
