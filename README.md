@@ -145,6 +145,24 @@ Let's get started: [How does an LLM use GPU memory?](https://outcomeschool.com/b
 
 ---
 
+## How Much GPU Memory Does a 70B Model Need?
+
+In this blog, we will learn about how much GPU memory a 70B model needs. We will also see how to calculate the memory for the weights, how the KV cache grows with the context length and the number of users, a Python calculator for the total memory, which GPUs can hold the model, and what we can do when the model does not fit.
+
+We will cover the following:
+
+* The three parts of the GPU memory
+* Part 1: The weights
+* Part 2: The KV cache
+* Part 3: The extra memory
+* A calculator in Python
+* Which GPUs can hold a 70B model?
+* What if the model does not fit?
+
+Let's get started: [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model)
+
+---
+
 ## Paged Attention in LLMs
 
 In this blog, we will learn about Paged Attention, a technique that solves the memory waste problem of KV Cache. It allows LLMs to serve many more users at the same time.
