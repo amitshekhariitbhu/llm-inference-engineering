@@ -601,6 +601,26 @@ Let's get started: [How does GGUF work?](https://outcomeschool.com/blog/how-does
 
 ---
 
+## Q4 vs Q5 vs Q8: Which Quantization Should You Use?
+
+In this blog, we will learn about Q4 vs Q5 vs Q8. We will also see what quantization does to a number, what the letters in a name like Q4_K_M mean, how the size, the quality, and the speed change with each level, and when to use which one.
+
+We will cover the following:
+
+* What is Quantization?
+* What do Q4, Q5, and Q8 do to a number?
+* What does Q4_K_M mean?
+* The size
+* The quality
+* The speed
+* Q4 vs Q5 vs Q8
+* Which one should we use?
+* How to test it on our own task
+
+Let's get started: [Q4 vs Q5 vs Q8: Which Quantization Should You Use?](https://outcomeschool.com/blog/q4-vs-q5-vs-q8-quantization)
+
+---
+
 ## How does Ollama work?
 
 In this blog, we will learn about how Ollama works. We will also see what running an LLM locally means, how quantization and the GGUF format make big models fit on a laptop, how the client and server talk to each other, what happens step by step when we run a model, and how we can use Ollama from our code.
