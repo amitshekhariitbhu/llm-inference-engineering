@@ -508,6 +508,25 @@ Let's get started: [How does vLLM work?](https://outcomeschool.com/blog/how-does
 
 ---
 
+## How Many Users Can One GPU Serve with vLLM?
+
+In this blog, we will learn about how many users one GPU can serve with vLLM. We will also see how vLLM serves many users together, how to calculate the limit from the GPU memory, how the speed for each user puts a second limit, how to convert online users into active requests, how to measure the real number, and how to serve more users on the same GPU.
+
+We will cover the following:
+
+* Online users vs active requests
+* How does vLLM serve many users together?
+* Limit 1: The GPU memory
+* Limit 2: The speed for each user
+* From online users to active requests
+* How to find the real number
+* What happens when we cross the limit?
+* How to serve more users on the same GPU
+
+Let's get started: [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
+
+---
+
 ## How to Deploy an LLM in Production?
 
 In this blog, we will learn about how to deploy an LLM in production. We will also see how running an LLM for real users differs from running it on our laptop, how to choose between an API and self-hosting, how to calculate the GPU memory we need, how an inference server serves many users at once, and how to scale, monitor, and safely update the deployment.
