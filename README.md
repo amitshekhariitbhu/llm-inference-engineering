@@ -527,6 +527,26 @@ Let's get started: [How Many Users Can One GPU Serve with vLLM?](https://outcome
 
 ---
 
+## How Do You Fix CUDA Out of Memory in vLLM?
+
+In this blog, we will learn about how to fix CUDA out of memory in vLLM. We will also see where the GPU memory goes when vLLM runs, how to find the moment of the error from the logs, how to fix the error at each moment, what `--gpu-memory-utilization` really does, and in which order we must try the fixes.
+
+We will cover the following:
+
+* Where does the GPU memory go in vLLM?
+* Step 1: Check who is using the GPU
+* Step 2: Find when the error comes
+* Case 1: The error comes while loading the model
+* Case 2: The error comes while creating the KV cache
+* Case 3: The error comes during the warmup
+* Case 4: The error comes while serving the requests
+* What does --gpu-memory-utilization really do?
+* In which order must we try the fixes?
+
+Let's get started: [How Do You Fix CUDA Out of Memory in vLLM?](https://outcomeschool.com/blog/cuda-out-of-memory-in-vllm)
+
+---
+
 ## How to Deploy an LLM in Production?
 
 In this blog, we will learn about how to deploy an LLM in production. We will also see how running an LLM for real users differs from running it on our laptop, how to choose between an API and self-hosting, how to calculate the GPU memory we need, how an inference server serves many users at once, and how to scale, monitor, and safely update the deployment.
