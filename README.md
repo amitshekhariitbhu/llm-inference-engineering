@@ -566,6 +566,27 @@ Let's get started: [How to Deploy an LLM in Production?](https://outcomeschool.c
 
 ---
 
+## Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?
+
+In this blog, we will learn about Self-Hosted LLM vs API and when self-hosting becomes cheaper. We will also see how each one charges us, how to find the number of requests where both cost the same, why an idle GPU makes the tokens expensive, how to check if one GPU can handle our traffic, and when to use which one.
+
+We will cover the following:
+
+* How does an API charge us?
+* How does self-hosting charge us?
+* The break-even point
+* A calculator in Python
+* The API price changes everything
+* The problem of the idle GPU
+* Can our GPU handle the traffic?
+* Reasons other than the cost
+* Self-Hosted LLM vs API
+* When to use which one?
+
+Let's get started: [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api)
+
+---
+
 ## How does SGLang work?
 
 In this blog, we will learn about how SGLang works. We will also see what problem it solves, how it makes serving large language models faster, and the clever ideas that make it special.
