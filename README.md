@@ -107,6 +107,8 @@ In this blog, we will learn about KV Cache - where K stands for Key and V stands
 
 Let's get started: [KV Cache in LLMs](https://outcomeschool.com/blog/kv-cache-in-llms)
 
+We can calculate the KV cache size of any model with our [KV Cache Calculator](https://outcomeschool.com/tools/kv-cache-calculator).
+
 ---
 
 ## KV Cache Compression
@@ -164,6 +166,8 @@ We will cover the following:
 * What if the model does not fit?
 
 Let's get started: [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model)
+
+We can calculate the GPU memory for any other model with our [LLM GPU Memory Calculator](https://outcomeschool.com/tools/llm-gpu-memory-calculator).
 
 ---
 
@@ -585,6 +589,8 @@ We will cover the following:
 
 Let's get started: [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api)
 
+We can calculate the monthly cost of an LLM API with our [LLM API Cost Calculator](https://outcomeschool.com/tools/llm-api-cost-calculator).
+
 ---
 
 ## How does SGLang work?
@@ -725,6 +731,8 @@ We will cover the following:
 * Why MoE powers many modern LLMs
 
 Let's get started: [Mixture of Experts Explained](https://outcomeschool.com/blog/mixture-of-experts)
+
+We can count the total and the active parameters of an MoE model in our [Transformer Parameter Calculator](https://outcomeschool.com/tools/transformer-parameter-calculator).
 
 ---
 
